@@ -1,0 +1,305 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html, body{
+    overflow-x: hidden;
+  }
+.notification {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    background-color: #fff;
+    background: #2ecc;
+    color: white;
+    padding: 15px 25px;
+    border-radius: 5px;
+    display: none;
+    animation: slideIn 0.3s ease;
+    z-index: 1000;
+}
+    @keyframes slideIn {
+      from {
+        transform: translateX(100%);
+        opacity: 0;
+      }
+      to {
+        transform: translateX(0);
+        opacity: 1;
+      }
+    }
+.content{
+    display: flex;
+    position: fixed;
+    backdrop-filter: blur(10px);
+    padding: 1em;
+    box-shadow: 0 3px 5px;
+    width: 98.5%;
+    z-index: 100;
+    border-radius: 60px;
+    height: 120px;
+    text-align: center;
+    margin: 10px;
+    justify-content: space-between;
+}
+.food{
+    display: flex;
+}
+.food img{
+    height: 17vh;
+}
+.food h2{
+    padding-top: 32px;
+    position: relative;
+    right: 20px;
+    font-weight: bold;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.list ul{
+    list-style: none;
+    font-size: 18px;
+    display: flex;
+    padding-top: 35px;
+    text-align: center;
+    gap: 40px;
+}
+.list li a{
+    text-decoration: none;
+    color: orangered;
+    font-weight: bolder;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+.list li a:hover{
+    background-color: rgb(219, 72, 18);
+    padding: 11px;
+    color: aliceblue;
+    border-radius: 25px;
+}
+.book{
+    margin-top: 26px;
+}
+.book button{
+    padding: 8px;
+    width: 120px;
+    font-weight: bolder;
+    border: solid 2px rgb(172, 46, 1);
+    margin-right: 25px;
+    border-top-left-radius: 15px;
+    color: aliceblue;
+    background-color: orangered;
+    border-bottom-right-radius: 15px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.book button:hover{
+    background-color: rgb(172, 46, 1);
+    border: solid 2px orangered;
+    border: solid 2px black;
+}
+.sidebar{
+    position: fixed;
+    z-index: 100;
+    top: 130px;
+    border-radius: 20px;
+    right: 20px;
+    transition: all ease-in-out 2s;
+    width: 250px;
+    background-color: #fff;
+    z-index: 999;
+    box-shadow: 5px 5px 10px black;
+    display: none;
+    flex-direction: column;
+    align-items: center;
+    align-items: flex-start;
+}
+.sidebar li{
+    width: 100%;
+}
+.sidebar li a{
+    color: rgb(2, 2, 2);
+}
+.sidebar{
+    width: 35%;
+    height: 365%;
+}
+@media(max-width: 830px){
+    .hide{
+        display: none;
+    }
+    .sidebar{
+    width: 85%;
+    height: 365%;
+}
+    .food img{
+        height: 17vh;
+    }
+    .food h2{
+        font-size: 0px;
+    }
+    .book button{
+        width: 60px;
+        height: 30px;
+        margin-top: 0.4em;
+        margin-left: 0.6em;
+    }
+}
+.chipps{
+    height: 100vh;
+}
+.vent{
+    display: flex;
+    margin-left: 2.5em;
+}
+.vent h2{
+    position: relative;
+    top: 48px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 59x;
+    right: 30px;
+}
+.put{
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+    margin-left: 3em;
+    margin-right: 3em;
+}
+.wed{
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+}
+.wed h1{
+    margin-bottom: 1em;
+    text-align: center;
+    font-style: italic;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+.ding{
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+.ding img{
+    height: 65vh;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    border-radius: 20px;
+    transition: all ease-in-out 2s;
+}
+.ding img:hover{
+    transform: scale(1.07);
+}
+.wedd{
+    margin-top: 60px;
+}
+.wedd h1{
+    margin-bottom: 1em;
+    text-align: center;
+    font-style: italic;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+.dding{
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+.dding img{
+    height: 65vh;
+    border-radius: 20px;
+    transition: all ease-in-out 2s;
+}
+.dding img:hover{
+    transform: scale(1.07);
+}
+.bedd{
+    margin-top: 60px;
+}
+.bedd h1{
+    margin-bottom: 1em;
+    text-align: center;
+    font-style: italic;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+.bbing{
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+.bbing img{
+    height: 65vh;
+    border-radius: 20px;
+    transition: all ease-in-out 2s;
+}
+.bbing img:hover{
+    transform: scale(1.07);
+}
+.bed{
+    margin-top: 60px;
+}
+.bed h1{
+    margin-bottom: 1em;
+    text-align: center;
+    font-style: italic;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+.bbin{
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+.bbin img{
+    height: 65vh;
+    border-radius: 20px;
+    transition: all ease-in-out 2s;
+}
+.bbin img:hover{
+    transform: scale(1.07);
+}
+.reg{
+    margin-top: 60px;
+    margin-bottom: 2em;
+}
+.reg h1{
+    margin-bottom: 1em;
+    text-align: center;
+    font-style: italic;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+.bbeg{
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+.bbeg img{
+    height: 65vh;
+    border-radius: 20px;
+    transition: all ease-in-out 2s;
+}
+.bbeg img:hover{
+    transform: scale(1.07);
+}
+@media(max-width: 830px){
+    .put{
+        margin-left: 3em;
+    }
+    .vent{
+        border: solid 0px;
+        border-radius: 600px;
+        width: 240px;
+        height: 150px;
+        margin-top: 2.1em;
+        background: linear-gradient(orangered, black);
+        margin-bottom: 2.1em;
+    }
+}
+footer{
+    background-color: orangered;
+    text-align: center;
+    align-items: center;
+    font-size: 25px;
+    font-weight: bolder;
+    padding: 7px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
